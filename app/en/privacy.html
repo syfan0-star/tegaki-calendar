@@ -27,11 +27,11 @@
 <body>
   <main>
     <h1>Tegaki Privacy Policy (App)</h1>
-    <p class="meta">Tegaki (App) / Last updated: November 8, 2026</p>
+    <p class="meta">Tegaki (App) / Last updated: December 18, 2026</p>
 
     <p>This is a translation for convenience. The Japanese version prevails.</p>
     <p><a href="../privacy.html" lang="ja">日本語版（正本）</a></p>
-    <p><strong>Summary</strong>: “Tegaki”, the app for iPad and iPhone, collects <strong>no information</strong> about you. There is no developer server, no account registration, and no advertising or analytics. Your handwriting and settings are saved only on your device (iPad or iPhone) and in your own iCloud, and the developer cannot see them. The App reads and writes events through the Calendar on your device, but that data is never sent outside the App. Apple handles payments, and the developer does not receive card details. Section 12 explains what happens when you email support.</p>
+    <p><strong>Summary</strong>: “Tegaki”, the app for iPad and iPhone, collects <strong>no information</strong> about you. There is no developer server, no account registration, and no advertising or analytics. Your handwriting and settings are saved only on your device (iPad or iPhone) and in your own iCloud, and the developer cannot see them. The App reads and writes events through the Calendar on your device, but that data is never sent outside the App (except when you send a PDF you made with “Export Handwriting” to a place you choose; see Section 4). Apple handles payments, and the developer does not receive card details. Section 12 explains what happens when you email support.</p>
     <p>Related documents: <a href="terms.html">Terms of Service</a> / <a href="support.html">Support</a></p>
 
     <h2 id="1-information-the-app-collects-none">1. Information the App collects: none</h2>
@@ -68,10 +68,13 @@
       <ul>
         <li>to show events on the day, week, month and year pages</li>
         <li>to save events you create from handwriting to the calendar you choose</li>
+        <li>to save events you create by touching and holding, or with “+ Event”, to the calendar you choose</li>
+        <li>to save the copies of events you duplicate to the same calendar as the original event</li>
         <li>to apply the changes you make when you edit or delete events</li>
+        <li>to ask iOS or iPadOS to fetch events from each calendar (such as iCloud and Google) to the device (iOS and iPadOS decide whether to fetch and when the events arrive)</li>
       </ul>
       </li>
-      <li><strong>What it is not used for</strong>: The App never sends the contents of events outside the device (to the developer or anyone else). It never creates or changes events on its own while you are not using it.</li>
+      <li><strong>What it is not used for</strong>: The App never sends the contents of events outside the device (to the developer or anyone else) (this does not cover you sending a PDF you made with “Export Handwriting” to the place you choose; the PDF contains the events on the page that is open (Section 4)). It never creates or changes events on its own while you are not using it.</li>
       <li><strong>About Google Calendar</strong>: The App does not connect to Google. iOS or iPadOS syncs the Google account you added in the Settings app on your device, and the App reads the result from the Calendar on your device. How Google handles your data is governed by Google's privacy policy.</li>
       <li><strong>Turning permission off</strong>: You can change it at any time in Settings &gt; Privacy &amp; Security &gt; Calendars &gt; Tegaki. If you turn it off, events are not shown, but handwriting still works.</li>
     </ul>
@@ -151,8 +154,8 @@
       </tbody>
     </table>
     <ul>
-      <li><strong>How we see it</strong>: In Apple's definition, “collecting” means sending data off the device so that the developer or third parties can use it later. In the App, events are only read from and written to the Calendar on the device, and handwriting is only saved in the user's own iCloud (an area the developer cannot access), so we consider that this is not “collecting”.</li>
-      <li><strong>Proposed explanation if App Review asks</strong>: “This app has no server. Calendar data is used with EventKit only to show and edit the events on the device, and it is not sent off the device. Handwriting data is saved in the user's own iCloud private database, which the developer cannot access. The app contains no analytics, ads or third-party SDKs.”</li>
+      <li><strong>How we see it</strong>: In Apple's definition, “collecting” means sending data off the device so that the developer or third parties can use it later. In the App, events are only read from and written to the Calendar on the device (except when the user sends a PDF made with “Export Handwriting” to a place the user chooses), and handwriting is only saved in the user's own iCloud (an area the developer cannot access), so we consider that this is not “collecting”.</li>
+      <li><strong>Proposed explanation if App Review asks</strong>: “This app has no server. Calendar data is used with EventKit only to show and edit the events on the device, and it is not sent off the device (except when the user sends a PDF made with “Export Handwriting” to a place the user chooses). Handwriting data is saved in the user's own iCloud private database, which the developer cannot access. The app contains no analytics, ads or third-party SDKs.”</li>
       <li><strong>Calendar permission text</strong> (the text iOS and iPadOS show when asking for permission; on devices in other languages, a translation of it is shown): 「カレンダーの予定を手帳のページに表示し、手書きから予定を作るために使います。iOS と iPadOS には読み取りだけの許可が無いため、フルアクセスをお願いしています。予定はこの端末の中だけで扱い、外部には送りません。」 It means: “This is used to show the events in your calendars on the planner pages and to create events from handwriting. iOS and iPadOS have no permission for only reading, so the App asks for full access. Events are handled only on this device and are not sent outside.”</li>
     </ul>
     <p class="meta">How this document was made: The developer wrote the Japanese version based on text prepared with AI, and checked its contents. This English translation was made with AI and checked by translating it back into Japanese. No native English speaker has reviewed it.</p>
