@@ -90,8 +90,16 @@
       <li>Is Settings &gt; Privacy &amp; Security &gt; Calendars &gt; Tegaki set to <strong>Full Access</strong>?</li>
       <li>Is that calendar ticked in the App's settings?</li>
       <li>Are you looking at the right date, week or month? (Tap “Today” at the top of the screen to go back to today.)</li>
-      <li>If it still does not appear, close the App once and open it again.</li>
+      <li>If it still does not appear, close the App once and open it again. If an event changed on another device takes a long time to appear, see also the next question.</li>
     </ol>
+    <h3 id="events-changed-on-another-device-or-in-google-calendar-are-slow-to-appear">Events changed on another device or in Google Calendar are slow to appear</h3>
+    <ol>
+      <li>Tap the cloud button at the top of the screen, and wait about a minute.</li>
+      <li>How often Google Calendar events arrive depends on the “Fetch New Data” setting of iOS and iPadOS. In Settings &gt; Apps &gt; Calendar &gt; Calendar Accounts &gt; Fetch New Data, set your Google account to “Fetch”, and choose a setting such as “Every 15 Minutes” (on iOS and iPadOS 17: Settings &gt; Calendar &gt; Accounts &gt; Fetch New Data). With “Automatically”, new data may be fetched only while the device is charging and on Wi-Fi.</li>
+      <li>Open the Calendar app, and pull down on the list to refresh it.</li>
+      <li>If the event still does not appear, check on icloud.com or calendar.google.com that it is in that calendar.</li>
+    </ol>
+    <p>Events you create or move in the App are saved to the calendar on your device right away. How quickly they reach your other devices is decided by iCloud or Google and by iOS and iPadOS.</p>
     <h3 id="how-do-i-move-an-event-with-my-finger">How do I move an event with my finger?</h3>
     <p>From version 1.5, you can move timed events with your finger on week and day pages. Touch and hold an event with your finger (a little longer when “Use Finger” is on), and the event is picked up, with its time shown next to your finger. Then move it up or down to change the time, or sideways to change the day. The time changes in 15-minute steps, and the length stays the same. When you lift your finger, the change is saved.</p>
     <p>When you move an event:</p>
@@ -265,6 +273,7 @@
     <p>On a device with version 1.4.2 or earlier, a stroke written across the boundary between month pages or between year pages (from version 1.4.3) appears only on the page where it is saved and looks cut off at the edge of the paper (it has not been deleted; if you erase that stroke on that device, it is erased on the new version too).</p>
     <p>On month and year pages, version 1.4.4 shows a stroke written past a cell over the cell below or the notes area, without making the row taller. On a device with version 1.4.3 or earlier, the row still gets taller to fit that stroke, as before, and parts of characters may look out of place (the data is the same). On a device with version 1.4.4 or earlier, if you close the App right after writing, your handwriting may not be sent until you open the App again on that device (nothing you wrote is lost; from version 1.4.5, the App keeps sending even if you go back to the Home Screen right away, for as long as iOS and iPadOS allow).</p>
     <p>An event moved with your finger in version 1.5 is saved in the Calendar app on your device, so a device with an earlier version also shows it at its new time (handwriting does not change).</p>
+    <p>The event fetching of version 1.5.1 works on the devices you have updated. Events and handwriting data do not change.</p>
     <h3 id="how-do-i-change-the-display-language">How do I change the display language?</h3>
     <p>The App's display switches to match the language of your device. It supports 10 languages: Japanese, English, Chinese (Simplified and Traditional), Korean, French, German, Spanish, Italian and Portuguese. On devices set to any other language, the App is shown in English.</p>
     <p>There is no language item in the App's own settings. To use a different language for the App only, choose it in the Settings app on your device:</p>
@@ -296,13 +305,14 @@
     <h3 id="my-week-handwriting-is-gone-what-should-i-do">My week handwriting is gone. What should I do?</h3>
     <p>Handwriting on week pages is saved separately for weeks that start on Monday and weeks that start on Sunday. Check that Settings &gt; Week Starts On is the same as when you wrote it. This setting is per device, so use the same setting on your iPad and iPhone to see the same week handwriting. Switching never deletes handwriting. Handwriting in a month page's cells for days of the previous or next month also comes back when you switch back. Words written across a weekend appear split into a Saturday part and a Sunday part when weeks start on Sunday. They join up again when you return to Monday.</p>
     <h2 id="known-limitations">Known limitations</h2>
+    <p>Events are the ones iOS or iPadOS has brought to this device from each calendar. The app asks iOS or iPadOS to fetch them when you open it, while it is open, and when you tap the cloud button at the top of the screen.</p>
     <table>
       <thead>
         <tr><th>Item</th><th>Details</th></tr>
       </thead>
       <tbody>
         <tr><td>Colors of single events</td><td>Colors given to single events in Google Calendar cannot be shown. Events are shown in the color of their calendar (because the sync of iOS and iPadOS brings only one color per calendar).</td></tr>
-        <tr><td>Sync interval</td><td>How often Google events reach your device depends on the “Fetch New Data” setting of iOS and iPadOS. With “Automatically”, new data may be fetched only while the device is charging and on Wi-Fi. To see changes right away, choose a setting such as “Every 15 Minutes”, or open the Calendar app and pull down to refresh. From version 1.4.5, while your handwriting syncs with iCloud, tapping the cloud button (☁) at the top of the screen or “Sync Now” in the App's Settings &gt; Sync asks iOS and iPadOS to fetch events before reading them again (iOS and iPadOS decide whether to fetch, so changes may not arrive right away).</td></tr>
+        <tr><td>Sync interval</td><td>How often Google events reach your device depends on the “Fetch New Data” setting of iOS and iPadOS. With “Automatically”, new data may be fetched only while the device is charging and on Wi-Fi. To see changes right away, choose a setting such as “Every 15 Minutes”, or open the Calendar app and pull down to refresh. From version 1.4.5, while your handwriting syncs with iCloud, tapping the cloud button (☁) at the top of the screen or “Sync Now” in the App's Settings &gt; Sync asks iOS and iPadOS to fetch events before reading them again (iOS and iPadOS decide whether to fetch, so changes may not arrive right away). From 1.5.1, the App asks iOS or iPadOS to fetch events when you open it, when you come back from another app, from time to time while it is open, and after you create or change an event in the App. The cloud button at the top of the screen and “Sync Now” in the App's Settings &gt; Sync ask whenever you tap them, whatever the handwriting sync is doing.</td></tr>
         <tr><td>Features only in Google</td><td>Email notifications for events, creating new Google calendars, and Google Tasks are not supported.</td></tr>
         <tr><td>Calendar permission</td><td>iOS and iPadOS have no permission for only reading. Even just showing events needs “Full Access”.</td></tr>
         <tr><td>Moving events with your finger</td><td>From version 1.5, you can move timed events on week and day pages with your finger. Events on month and year pages, and events in the all-day area at the top of week and day pages, cannot be moved with your finger (touching and holding them only shows a menu). The menu in the all-day area also opens when you touch and hold with Apple Pencil. When you move an event, handwriting written over it stays at the original time. Events cannot be moved with a mouse or trackpad. Events you were invited to and events with invitees cannot be moved with your finger. If only your palm rests on an event first and stays still, the event may, in rare cases, be picked up. If it is picked up and moved, put it back with “Undo” or ↶.</td></tr>
