@@ -145,6 +145,30 @@
       <li>Changes to events are saved in the Calendar app on your device. They also reach your other devices and Google Calendar, and, for a shared calendar, the devices of the people you share it with (they may get a notification).</li>
       <li>Whether you are moving an event or tapping “Undo”, if the event has already been changed elsewhere (in Google Calendar or on another device), nothing is changed, so that the other change is not overwritten (“The event was updated elsewhere, so nothing was changed” appears).</li>
     </ul>
+    <h3 id="how-do-i-change-an-events-date-and-time">How do I change an event's date and time?</h3>
+    <p>From version 1.6.1, the “Starts” and “Ends” rows on the screens where you create and edit events work like the built-in Calendar app. Each row has a date button (such as Dec 22, 2026) and a time button (such as 1:00 PM). The buttons line up in the two rows.</p>
+    <p>Opening and closing:</p>
+    <ul>
+      <li>When you tap a date button, a month calendar opens right below that row. The rows below are pushed down, not covered. The calendar stays open after you choose a day, so you can choose again.</li>
+      <li>When you tap a time button, a time wheel (where you turn the hour and the minute) opens in the same place. The minutes move one by one (00, 01, 02 … 59), so you can set a time such as 7:23 for a train or a bus directly.</li>
+      <li>Only one is open at a time. Tapping another button switches to it in one tap, and tapping the same button again closes it. You do not need to tap outside to close it.</li>
+      <li>When you move “Starts”, “Ends” follows and keeps the same length.</li>
+      <li>Opening the time wheel and closing it without turning it does not change the time (an event made in another app at a time such as 9:07 stays at 9:07).</li>
+      <li>On iPad, the event screen is still the card in the middle. The card scrolls so that the open calendar or wheel and the row right below it can be seen. On iPhone in landscape, the calendar is taller than the screen, so it shows from its top edge (scroll with your finger to see the rest).</li>
+    </ul>
+    <p>When the end is before the start:</p>
+    <ul>
+      <li>When you set “Ends” before “Starts” (for an event with times, also at the same time), the date and time of “Ends” are struck through. The App no longer corrects them silently.</li>
+      <li>If you tap “Save” then, the open calendar or wheel closes, “The end must be after the start” (for an all-day event, “The end date must be on or after the start date”) appears in red, and nothing is saved. Move “Starts” earlier or “Ends” later, and the line goes away.</li>
+    </ul>
+    <p>All-day, the week start and repeats:</p>
+    <ul>
+      <li>The “All-day” switch is below “Ends”. For an all-day event too, the rows are still named “Starts” and “Ends”, and there are no time buttons. Turning on “All-day” closes an open time wheel.</li>
+      <li>The calendar starts the week as Settings &gt; Week Starts On says (in the same order as the month pages).</li>
+      <li>When “End Repeat” is “On Date”, tapping its date also opens a calendar below that row. Together with “Starts” and “Ends”, only one is open at a time. If the end of the repeat is before the start, a red message still appears when you save, as before.</li>
+      <li>While you are viewing the details of an event that cannot be changed, and while saving, the buttons cannot be tapped (you can still read them).</li>
+      <li>With larger text, the buttons go onto two lines or stack up. The two rows are always arranged the same way.</li>
+    </ul>
     <h3 id="how-do-i-repeat-an-event">How do I repeat an event?</h3>
     <p>From version 1.6, you can repeat an event with “Repeat” on the screens where you create and edit events. The choices are “Never”, “Every Day”, “Every Week”, “Every 2 Weeks”, “Every Month” and “Every Year”. When you choose a repeat, an “End Repeat” row appears below it, with “Never” (the repeat has no end), “On Date” (until that day; the event on that day is included) and “After” (it ends after a number of times, from 2 to 999). A repeating event you create is saved in the Calendar app on your device and shows there as a repeating event too (in some languages, the Calendar app names the choices a little differently).</p>
     <p>When you change a repeat:</p>
